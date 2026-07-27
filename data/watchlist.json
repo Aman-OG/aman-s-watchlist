@@ -1402,5 +1402,58 @@
     "rating": 7.9,
     "favorite": false,
     "thoughts": ""
+  },
+  {
+    "id": 112,
+    "title": "From",
+    "type": "series",
+    "year": 2022,
+    "genres": ["Action", "Drama", "Horror", "Thriller"],
+    "poster": "https://media.themoviedb.org/t/p/w600_and_h900_face/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+    "banner": "https://media.themoviedb.org/t/p/w600_and_h900_face/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+    "status": "completed",
+    "rating": 7.8,
+    "favorite": false,
+    "thoughts": ""
+  }
+  ,
+  {
+    "id": 113,
+    "title": "The Penguin",
+    "type": "series",
+    "year": 2024,
+    "genres": ["Action", "Drama", "Gangster"],
+    "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
+    "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
+    "status": "completed",
+    "rating": 8.6,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 114,
+    "title": "Mare of Easttown",
+    "type": "series",
+    "year": 2021,
+    "genres": ["Action", "Drama", "Crime", "Police Drama"],
+    "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
+    "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
+    "status": "completed",
+    "rating": 8.4,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 115,
+    "title": "The Pitt",
+    "type": "series",
+    "year": 2025,
+    "genres": ["Medical Drama", "Physcological Drama", "Drama"],
+    "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+    "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+    "status": "completed",
+    "rating": 8.9,
+    "favorite": false,
+    "thoughts": ""
   }
 ]
