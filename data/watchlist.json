@@ -4,7 +4,10 @@
     "title": "1883",
     "type": "series",
     "year": 2021,
-    "genres": ["Drama", "Western"],
+    "genres": [
+      "Drama",
+      "Western"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/396390/posters/6186a841002db.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/396390/posters/6186a841002db.jpg",
     "status": "completed",
@@ -17,7 +20,10 @@
     "title": "1923",
     "type": "series",
     "year": 2022,
-    "genres": ["Drama", "Western"],
+    "genres": [
+      "Drama",
+      "Western"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/416491/posters/63aa25026aabf.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/416491/posters/63aa25026aabf.jpg",
     "status": "completed",
@@ -30,7 +36,11 @@
     "title": "A Knight of the Seven Kingdoms",
     "type": "series",
     "year": 2026,
-    "genres": ["Adventure", "Drama", "Fantasy"],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/433631/posters/6934ab30720ee.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/433631/posters/6934ab30720ee.jpg",
     "status": "completed",
@@ -43,7 +53,13 @@
     "title": "Arcane",
     "type": "series",
     "year": 2021,
-    "genres": ["Action", "Adventure", "Animation", "Fantasy", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Fantasy",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/371028/posters/617f6a8c59e8f.jpg",
     "banner": "https://media.themoviedb.org/t/p/w94_and_h141_face/abf8tHznhSvl9BAElD2cQeRr7do.jpg",
     "status": "completed",
@@ -56,7 +72,12 @@
     "title": "Arrow",
     "type": "series",
     "year": 2012,
-    "genres": ["Action", "Adventure", "Crime", "Superhero"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime",
+      "Superhero"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/257655-19.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/257655-19.jpg",
     "status": "Not completed",
@@ -69,7 +90,11 @@
     "title": "Band of Brothers",
     "type": "series",
     "year": 2001,
-    "genres": ["Drama", "History", "War"],
+    "genres": [
+      "Drama",
+      "History",
+      "War"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/74205-12.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/74205-12.jpg",
     "status": "completed",
@@ -82,7 +107,12 @@
     "title": "Banshee",
     "type": "series",
     "year": 2013,
-    "genres": ["Action", "Crime", "Drama", "Thriller"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/259765-9.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/259765-9.jpg",
     "status": "completed",
@@ -95,7 +125,10 @@
     "title": "Better Call Saul",
     "type": "series",
     "year": 2015,
-    "genres": ["Crime", "Drama"],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/273181/posters/625dca9d408d4.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/273181/posters/625dca9d408d4.jpg",
     "status": "completed",
@@ -108,7 +141,11 @@
     "title": "Black Mirror",
     "type": "series",
     "year": 2011,
-    "genres": ["Drama", "Sci-Fi", "Thriller"],
+    "genres": [
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/253463-4.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/253463-4.jpg",
     "status": "completed",
@@ -121,7 +158,12 @@
     "title": "Blindspot",
     "type": "series",
     "year": 2015,
-    "genres": ["Action", "Crime", "Drama", "Mystery"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
     "poster": "https://imgs.search.brave.com/82DOzyUkX_ylwS15yOGQy7QIiWgRKqbKoCB_uIzkjw0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk5EZGhaREEy/TVRZdE4yRXlZaTAw/T0RrNExXSTNObVV0/TWpNNE56azVPRFkx/TnpWbVhrRXlYa0Zx/Y0djQC5fVjFfLmpw/Zw",
     "banner": "https://artworks.thetvdb.com/banners/posters/295647-2.jpg",
     "status": "completed",
@@ -134,7 +176,11 @@
     "title": "Breaking Bad",
     "type": "series",
     "year": 2008,
-    "genres": ["Crime", "Drama", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/81189-10.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/81189-10.jpg",
     "status": "completed",
@@ -147,7 +193,12 @@
     "title": "Bridal Mask",
     "type": "series",
     "year": 2012,
-    "genres": ["Action", "Drama", "History", "Romance"],
+    "genres": [
+      "Action",
+      "Drama",
+      "History",
+      "Romance"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/259558-4.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/259558-4.jpg",
     "status": "completed",
@@ -160,7 +211,11 @@
     "title": "Chernobyl",
     "type": "series",
     "year": 2019,
-    "genres": ["Drama", "History", "Thriller"],
+    "genres": [
+      "Drama",
+      "History",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5cc12861c93e4.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/5cc12861c93e4.jpg",
     "status": "completed",
@@ -173,7 +228,12 @@
     "title": "Cobra Kai",
     "type": "series",
     "year": 2018,
-    "genres": ["Action", "Comedy", "Drama", "Sport"],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Sport"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/332858-2.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/332858-2.jpg",
     "status": "completed",
@@ -186,7 +246,12 @@
     "title": "Da Vinci's Demons",
     "type": "series",
     "year": 2013,
-    "genres": ["Adventure", "Biography", "Drama", "Fantasy"],
+    "genres": [
+      "Adventure",
+      "Biography",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/259669-2.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/259669-2.jpg",
     "status": "completed",
@@ -199,7 +264,12 @@
     "title": "Daredevil",
     "type": "series",
     "year": 2015,
-    "genres": ["Action", "Crime", "Drama", "Superhero"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Superhero"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/281662-1.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/281662-1.jpg",
     "status": "completed",
@@ -212,7 +282,12 @@
     "title": "Dexter",
     "type": "series",
     "year": 2006,
-    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/79349-27.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/79349-27.jpg",
     "status": "completed",
@@ -225,7 +300,10 @@
     "title": "Dutton Ranch",
     "type": "series",
     "year": 2026,
-    "genres": ["Drama", "Western"],
+    "genres": [
+      "Drama",
+      "Western"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/463308/posters/6a0864b06374d.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/463308/posters/6a0864b06374d.jpg",
     "status": "completed",
@@ -238,7 +316,11 @@
     "title": "Fargo",
     "type": "series",
     "year": 2014,
-    "genres": ["Crime", "Drama", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/269613/posters/5f593461e4921.jpg",
     "banner": "https://artworks.thetvdb.com/banners/series/269613/posters/5f593461e4921.jpg",
     "status": "completed",
@@ -251,7 +333,10 @@
     "title": "Fleabag",
     "type": "series",
     "year": 2016,
-    "genres": ["Comedy", "Drama"],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/314614/posters/601feb0c8a666.jpg",
     "banner": "https://artworks.thetvdb.com/banners/series/314614/posters/601feb0c8a666.jpg",
     "status": "completed",
@@ -264,7 +349,12 @@
     "title": "Game of Thrones",
     "type": "series",
     "year": 2011,
-    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/121361-4.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/121361-4.jpg",
     "status": "completed",
@@ -277,7 +367,12 @@
     "title": "Gotham",
     "type": "series",
     "year": 2014,
-    "genres": ["Action", "Crime", "Drama", "Superhero"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Superhero"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/274431-26.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/274431-26.jpg",
     "status": "completed",
@@ -290,7 +385,12 @@
     "title": "Hannibal",
     "type": "series",
     "year": 2013,
-    "genres": ["Crime", "Drama", "Horror", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/259063-9.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/259063-9.jpg",
     "status": "completed",
@@ -303,7 +403,12 @@
     "title": "House of the Dragon",
     "type": "series",
     "year": 2022,
-    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/371572/posters/6314b92a64a1f.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/371572/posters/6314b92a64a1f.jpg",
     "status": "completed",
@@ -316,7 +421,12 @@
     "title": "Killing Eve",
     "type": "series",
     "year": 2018,
-    "genres": ["Action", "Crime", "Drama", "Thriller"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/340959/posters/5e8336febba23.jpg",
     "banner": "https://artworks.thetvdb.com/banners/series/340959/posters/5e8336febba23.jpg",
     "status": "completed",
@@ -329,7 +439,12 @@
     "title": "Knightfall",
     "type": "series",
     "year": 2017,
-    "genres": ["Action", "Adventure", "Drama", "History"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "History"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/323608-1.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/323608-1.jpg",
     "status": "completed",
@@ -342,7 +457,9 @@
     "title": "Landman",
     "type": "series",
     "year": 2024,
-    "genres": ["Drama"],
+    "genres": [
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/397424/posters/672151a55006f.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/397424/posters/672151a55006f.jpg",
     "status": "completed",
@@ -355,7 +472,11 @@
     "title": "Legend of the Seeker",
     "type": "series",
     "year": 2008,
-    "genres": ["Action", "Adventure", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/82672-6.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/82672-6.jpg",
     "status": "completed",
@@ -368,7 +489,12 @@
     "title": "Legacies",
     "type": "series",
     "year": 2018,
-    "genres": ["Adventure", "Drama", "Fantasy", "Horror"],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/349309/posters/5ff8083c04113.jpg",
     "banner": "https://artworks.thetvdb.com/banners/series/349309/posters/5ff8083c04113.jpg",
     "status": "completed",
@@ -381,7 +507,12 @@
     "title": "Lethal Weapon",
     "type": "series",
     "year": 2016,
-    "genres": ["Action", "Comedy", "Crime", "Drama"],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/311790-1.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/311790-1.jpg",
     "status": "completed",
@@ -394,7 +525,12 @@
     "title": "Lost",
     "type": "series",
     "year": 2004,
-    "genres": ["Adventure", "Drama", "Mystery", "Sci-Fi"],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/73739-11.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/73739-11.jpg",
     "status": "completed",
@@ -407,7 +543,13 @@
     "title": "Love, Death & Robots",
     "type": "series",
     "year": 2019,
-    "genres": ["Animation", "Comedy", "Fantasy", "Horror", "Sci-Fi"],
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Fantasy",
+      "Horror",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/357888/posters/607da9fc6a6a1.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/357888/posters/607da9fc6a6a1.jpg",
     "status": "completed",
@@ -420,7 +562,12 @@
     "title": "Lucifer",
     "type": "series",
     "year": 2016,
-    "genres": ["Crime", "Drama", "Fantasy", "Mystery"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/295685-9.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/295685-9.jpg",
     "status": "completed",
@@ -433,7 +580,13 @@
     "title": "Lupin",
     "type": "series",
     "year": 2021,
-    "genres": ["Action", "Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/375921/posters/64f30bf7d09a8.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/375921/posters/64f30bf7d09a8.jpg",
     "status": "completed",
@@ -446,7 +599,9 @@
     "title": "Mad Men",
     "type": "series",
     "year": 2007,
-    "genres": ["Drama"],
+    "genres": [
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/80337-4.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/80337-4.jpg",
     "status": "completed",
@@ -459,7 +614,12 @@
     "title": "Marco Polo",
     "type": "series",
     "year": 2014,
-    "genres": ["Action", "Adventure", "Drama", "History"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "History"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/266091-14.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/266091-14.jpg",
     "status": "completed",
@@ -472,7 +632,11 @@
     "title": "Messiah",
     "type": "series",
     "year": 2020,
-    "genres": ["Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/373186/posters/62035779.jpg",
     "banner": "https://artworks.thetvdb.com/banners/series/373186/posters/62035779.jpg",
     "status": "completed",
@@ -485,7 +649,12 @@
     "title": "Mindhunter",
     "type": "series",
     "year": 2017,
-    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5d4dca1184832.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/5d4dca1184832.jpg",
     "status": "completed",
@@ -498,7 +667,9 @@
     "title": "Mind Your Language",
     "type": "series",
     "year": 1977,
-    "genres": ["Comedy"],
+    "genres": [
+      "Comedy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/78286-2.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/78286-2.jpg",
     "status": "completed",
@@ -511,7 +682,13 @@
     "title": "Money Heist",
     "type": "series",
     "year": 2017,
-    "genres": ["Action", "Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/327417/posters/61081245a014c.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/327417/posters/61081245a014c.jpg",
     "status": "completed",
@@ -524,7 +701,11 @@
     "title": "Mr. Robot",
     "type": "series",
     "year": 2015,
-    "genres": ["Crime", "Drama", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/289590-12.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/289590-12.jpg",
     "status": "completed",
@@ -537,7 +718,12 @@
     "title": "Narcos",
     "type": "series",
     "year": 2015,
-    "genres": ["Biography", "Crime", "Drama", "Thriller"],
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/282670-9.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/282670-9.jpg",
     "status": "completed",
@@ -550,7 +736,12 @@
     "title": "Outer Banks",
     "type": "series",
     "year": 2020,
-    "genres": ["Action", "Crime", "Drama", "Mystery"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/379169/posters/5f3f6b28c81ce.jpg",
     "banner": "https://artworks.thetvdb.com/banners/series/379169/posters/5f3f6b28c81ce.jpg",
     "status": "completed",
@@ -563,7 +754,11 @@
     "title": "Ozark",
     "type": "series",
     "year": 2017,
-    "genres": ["Crime", "Drama", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/329089/posters/61d7484341f02.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/329089/posters/61d7484341f02.jpg",
     "status": "completed",
@@ -576,7 +771,10 @@
     "title": "Peaky Blinders",
     "type": "series",
     "year": 2013,
-    "genres": ["Crime", "Drama"],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/270915-21.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/270915-21.jpg",
     "status": "completed",
@@ -589,7 +787,13 @@
     "title": "Person of Interest",
     "type": "series",
     "year": 2011,
-    "genres": ["Action", "Crime", "Drama", "Mystery", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/248742-1.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/248742-1.jpg",
     "status": "completed",
@@ -602,7 +806,12 @@
     "title": "Prison Break",
     "type": "series",
     "year": 2005,
-    "genres": ["Action", "Crime", "Drama", "Thriller"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5c9e0957ce5be.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/5c9e0957ce5be.jpg",
     "status": "completed",
@@ -615,7 +824,11 @@
     "title": "Queen of the South",
     "type": "series",
     "year": 2016,
-    "genres": ["Action", "Crime", "Drama"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/306719-1.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/306719-1.jpg",
     "status": "completed",
@@ -628,7 +841,12 @@
     "title": "Reacher",
     "type": "series",
     "year": 2022,
-    "genres": ["Action", "Crime", "Drama", "Thriller"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/366924/posters/655131f48f1a3.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -641,7 +859,11 @@
     "title": "Riverdale",
     "type": "series",
     "year": 2017,
-    "genres": ["Crime", "Drama", "Mystery"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/311954-27.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -654,7 +876,11 @@
     "title": "See",
     "type": "series",
     "year": 2019,
-    "genres": ["Action", "Drama", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/361565/posters/61126bd10a396.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -667,7 +893,12 @@
     "title": "Severance",
     "type": "series",
     "year": 2022,
-    "genres": ["Drama", "Mystery", "Sci-Fi", "Thriller"],
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/371980/posters/621096b26f0e2.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -680,7 +911,12 @@
     "title": "Sherlock",
     "type": "series",
     "year": 2010,
-    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/176941-17.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -693,7 +929,10 @@
     "title": "Snowfall",
     "type": "series",
     "year": 2017,
-    "genres": ["Crime", "Drama"],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5d007d3a5ce48.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -706,7 +945,12 @@
     "title": "Spartacus",
     "type": "series",
     "year": 2010,
-    "genres": ["Action", "Adventure", "Biography", "Drama"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Biography",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/129261-11.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -719,7 +963,12 @@
     "title": "Squid Game",
     "type": "series",
     "year": 2021,
-    "genres": ["Action", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/383275/posters/62ead0a3b1147.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -732,7 +981,13 @@
     "title": "Stranger Things",
     "type": "series",
     "year": 2016,
-    "genres": ["Drama", "Fantasy", "Horror", "Mystery", "Sci-Fi"],
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/305288-4.jpg",
     "banner": "https://image.tmdb.org/t/p/original/56v2KjBlU4XaOv9rVYEQypROD7P.jpg",
     "status": "completed",
@@ -745,7 +1000,10 @@
     "title": "Suits",
     "type": "series",
     "year": 2011,
-    "genres": ["Comedy", "Drama"],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/247808-6.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -758,7 +1016,12 @@
     "title": "Teen Wolf",
     "type": "series",
     "year": 2011,
-    "genres": ["Action", "Comedy", "Drama", "Fantasy"],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/175001-20.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -771,7 +1034,12 @@
     "title": "The 100",
     "type": "series",
     "year": 2014,
-    "genres": ["Action", "Adventure", "Drama", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/268592/posters/5ec0923cb5ac1.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -784,7 +1052,12 @@
     "title": "The Last Kingdom",
     "type": "series",
     "year": 2015,
-    "genres": ["Action", "Drama", "History", "War"],
+    "genres": [
+      "Action",
+      "Drama",
+      "History",
+      "War"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/298566/posters/5e9377f69890d.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -797,7 +1070,13 @@
     "title": "The Last of Us",
     "type": "series",
     "year": 2023,
-    "genres": ["Action", "Adventure", "Drama", "Horror", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Horror",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/392256/posters/6362e8b41ca10.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -810,7 +1089,12 @@
     "title": "The Last Ship",
     "type": "series",
     "year": 2014,
-    "genres": ["Action", "Drama", "Sci-Fi", "Thriller"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/269533-4.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -823,7 +1107,11 @@
     "title": "The Leftovers",
     "type": "series",
     "year": 2014,
-    "genres": ["Drama", "Fantasy", "Mystery"],
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/269689-11.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -836,7 +1124,12 @@
     "title": "The Mentalist",
     "type": "series",
     "year": 2008,
-    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/82459-6.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -849,7 +1142,12 @@
     "title": "The Night Of",
     "type": "series",
     "year": 2016,
-    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/310516-3.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -862,7 +1160,11 @@
     "title": "The Originals",
     "type": "series",
     "year": 2013,
-    "genres": ["Drama", "Fantasy", "Horror"],
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/266883-7.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -875,7 +1177,12 @@
     "title": "The Punisher",
     "type": "series",
     "year": 2017,
-    "genres": ["Action", "Crime", "Drama", "Superhero"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Superhero"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/331980-3.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -888,7 +1195,9 @@
     "title": "The Queen's Gambit",
     "type": "series",
     "year": 2020,
-    "genres": ["Drama"],
+    "genres": [
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/387115/posters/5f6dbc7a694a9.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -901,7 +1210,10 @@
     "title": "The Sopranos",
     "type": "series",
     "year": 1999,
-    "genres": ["Crime", "Drama"],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/75299-17.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -914,7 +1226,11 @@
     "title": "The Terminal List",
     "type": "series",
     "year": 2022,
-    "genres": ["Action", "Drama", "Thriller"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/399917/posters/62a1b30a18485.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -927,7 +1243,13 @@
     "title": "The Umbrella Academy",
     "type": "series",
     "year": 2019,
-    "genres": ["Action", "Adventure", "Comedy", "Fantasy", "Superhero"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy",
+      "Superhero"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/353764/posters/5efd5534a2ce9.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -940,7 +1262,12 @@
     "title": "The Vampire Diaries",
     "type": "series",
     "year": 2009,
-    "genres": ["Drama", "Fantasy", "Horror", "Romance"],
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Romance"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/63bf4a70f3055.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -953,7 +1280,11 @@
     "title": "The Wire",
     "type": "series",
     "year": 2002,
-    "genres": ["Crime", "Drama", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/79126-2.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -966,7 +1297,12 @@
     "title": "The Witcher",
     "type": "series",
     "year": 2019,
-    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/362696/posters/6447fd2e14bd2.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -979,7 +1315,12 @@
     "title": "True Detective",
     "type": "series",
     "year": 2014,
-    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/270633-3.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "Not completed",
@@ -992,7 +1333,12 @@
     "title": "Twin Peaks",
     "type": "series",
     "year": 1990,
-    "genres": ["Crime", "Drama", "Horror", "Mystery"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/70533-21.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "Not completed",
@@ -1005,7 +1351,12 @@
     "title": "Under the Dome",
     "type": "series",
     "year": 2013,
-    "genres": ["Drama", "Mystery", "Sci-Fi", "Thriller"],
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/264492-2.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1018,7 +1369,12 @@
     "title": "Vikings",
     "type": "series",
     "year": 2013,
-    "genres": ["Action", "Adventure", "Drama", "History"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "History"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/260449-3.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1031,7 +1387,11 @@
     "title": "Vis a Vis(Locked Up)",
     "type": "series",
     "year": 2015,
-    "genres": ["Crime", "Drama", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/294741-8.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1044,7 +1404,11 @@
     "title": "Warrior",
     "type": "series",
     "year": 2019,
-    "genres": ["Action", "Crime", "Drama"],
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/359326/posters/5f78e6b4aff98.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1057,7 +1421,11 @@
     "title": "Wednesday",
     "type": "series",
     "year": 2022,
-    "genres": ["Comedy", "Fantasy", "Mystery"],
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Mystery"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/397060/posters/6729521e6fe2c.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1070,7 +1438,12 @@
     "title": "Westworld",
     "type": "series",
     "year": 2016,
-    "genres": ["Drama", "Mystery", "Sci-Fi", "Thriller"],
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/296762/posters/62088687.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1083,7 +1456,11 @@
     "title": "When They See Us",
     "type": "series",
     "year": 2019,
-    "genres": ["Biography", "Crime", "Drama"],
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5cf14507193f2.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1096,7 +1473,10 @@
     "title": "Yellowstone",
     "type": "series",
     "year": 2018,
-    "genres": ["Drama", "Western"],
+    "genres": [
+      "Drama",
+      "Western"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5d1bfa6c30c50.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1109,7 +1489,12 @@
     "title": "Attack on Titan",
     "type": "anime",
     "year": 2013,
-    "genres": ["Action", "Drama", "Fantasy", "Horror"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/movie/6286/posters/639241fd2776c.jpg",
     "banner": "https://image.tmdb.org/t/p/original/aiy3G1cYWV3LgKZHY6a3QvfjhFo.jpg",
     "status": "completed",
@@ -1122,7 +1507,11 @@
     "title": "Black Clover",
     "type": "anime",
     "year": 2017,
-    "genres": ["Action", "Comedy", "Fantasy"],
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/331753/posters/64c2cd7d875f8.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1135,7 +1524,11 @@
     "title": "Bleach",
     "type": "anime",
     "year": 2004,
-    "genres": ["Action", "Adventure", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/74796/posters/66d7d367dc8fd.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1148,7 +1541,12 @@
     "title": "Code Geass: Lelouch of the Rebellion",
     "type": "anime",
     "year": 2006,
-    "genres": ["Action", "Drama", "Mecha", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Mecha",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/79525/posters/5e932a5ae2297.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1161,7 +1559,13 @@
     "title": "Death Note",
     "type": "anime",
     "year": 2006,
-    "genres": ["Crime", "Drama", "Mystery", "Supernatural", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Supernatural",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/79481/posters/6149bfa178b20.jpg",
     "banner": "https://image.tmdb.org/t/p/original/vW4OkKq8KHgKXQ3q2O0qBt0M5Nt.jpg",
     "status": "completed",
@@ -1174,7 +1578,11 @@
     "title": "Demon Slayer: Kimetsu no Yaiba",
     "type": "anime",
     "year": 2019,
-    "genres": ["Action", "Fantasy", "Horror"],
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/348545/posters/60908d475f49a.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1187,7 +1595,11 @@
     "title": "Frieren: Beyond Journey's End",
     "type": "anime",
     "year": 2023,
-    "genres": ["Adventure", "Drama", "Fantasy"],
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/424536/posters/68d6d5b36aa2f.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1200,7 +1612,12 @@
     "title": "Fullmetal Alchemist: Brotherhood",
     "type": "anime",
     "year": 2009,
-    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/85249/posters/62078837.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1213,7 +1630,11 @@
     "title": "Hunter x Hunter",
     "type": "anime",
     "year": 2011,
-    "genres": ["Action", "Adventure", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/79076-5.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1226,7 +1647,11 @@
     "title": "Jujutsu Kaisen",
     "type": "anime",
     "year": 2020,
-    "genres": ["Action", "Fantasy", "Horror"],
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/377543/posters/5ecb7bcccc897.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1239,7 +1664,12 @@
     "title": "Monster",
     "type": "anime",
     "year": 2004,
-    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/74599/posters/6103beac948eb.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1252,7 +1682,11 @@
     "title": "Naruto",
     "type": "anime",
     "year": 2002,
-    "genres": ["Action", "Adventure", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/78857/posters/6069f97b9bad8.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1265,7 +1699,10 @@
     "title": "Solo Leveling",
     "type": "anime",
     "year": 2024,
-    "genres": ["Action", "Fantasy"],
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/389597/posters/677a3a1d750ef.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1278,7 +1715,12 @@
     "title": "Tokyo Ghoul",
     "type": "anime",
     "year": 2014,
-    "genres": ["Action", "Drama", "Fantasy", "Horror"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/movies/5644/posters/25868130.jpg",
     "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
     "status": "completed",
@@ -1291,7 +1733,12 @@
     "title": "Vinland Saga",
     "type": "anime",
     "year": 2019,
-    "genres": ["Action", "Adventure", "Drama", "History"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "History"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/359274/posters/63c5b1a748e67.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1304,7 +1751,12 @@
     "title": "Cursed",
     "type": "series",
     "year": 2020,
-    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/series/369950/posters/5eb452e199fca.jpg",
     "banner": "https://artworks.thetvdb.com/banners/series/369950/posters/5eb452e199fca.jpg",
     "status": "completed",
@@ -1317,7 +1769,12 @@
     "title": "Into the Badlands",
     "type": "series",
     "year": 2015,
-    "genres": ["Action", "Adventure", "Drama", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/289079-4.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/289079-4.jpg",
     "status": "completed",
@@ -1330,7 +1787,13 @@
     "title": "Limitless",
     "type": "series",
     "year": 2015,
-    "genres": ["Comedy", "Crime", "Drama", "Sci-Fi", "Thriller"],
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/295743-3.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/295743-3.jpg",
     "status": "completed",
@@ -1343,7 +1806,12 @@
     "title": "Revolution",
     "type": "series",
     "year": 2012,
-    "genres": ["Action", "Adventure", "Drama", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/258823-8.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/258823-8.jpg",
     "status": "completed",
@@ -1356,7 +1824,12 @@
     "title": "Altered Carbon",
     "type": "series",
     "year": 2018,
-    "genres": ["Action", "Drama", "Sci-Fi", "Thriller"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5bacc6d90542a.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/5bacc6d90542a.jpg",
     "status": "completed",
@@ -1369,7 +1842,14 @@
     "title": "The Secret Circle",
     "type": "series",
     "year": 2011,
-    "genres": ["Drama", "Fantasy", "Horror", "Mystery", "Romance", "Thriller"],
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror",
+      "Mystery",
+      "Romance",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/65e4f7ab6d5a8.jpg",
     "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
     "status": "completed",
@@ -1382,7 +1862,13 @@
     "title": "The Shannara Chronicles",
     "type": "series",
     "year": 2016,
-    "genres": ["Action", "Adventure", "Drama", "Fantasy", "Sci-Fi"],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "Sci-Fi"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/posters/289096-3.jpg",
     "banner": "https://artworks.thetvdb.com/banners/posters/289096-3.jpg",
     "status": "completed",
@@ -1395,7 +1881,12 @@
     "title": "The Spy",
     "type": "series",
     "year": 2019,
-    "genres": ["Biography", "Drama", "History", "Thriller"],
+    "genres": [
+      "Biography",
+      "Drama",
+      "History",
+      "Thriller"
+    ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/368109/posters/65203e439efc6.jpg",
     "banner": "https://artworks.thetvdb.com/banners/v4/series/368109/posters/65203e439efc6.jpg",
     "status": "completed",
@@ -1408,21 +1899,29 @@
     "title": "From",
     "type": "series",
     "year": 2022,
-    "genres": ["Action", "Drama", "Horror", "Thriller"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Horror",
+      "Thriller"
+    ],
     "poster": "https://media.themoviedb.org/t/p/w600_and_h900_face/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "banner": "https://media.themoviedb.org/t/p/w600_and_h900_face/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "status": "completed",
     "rating": 7.8,
     "favorite": false,
     "thoughts": ""
-  }
-  ,
+  },
   {
     "id": 113,
     "title": "The Penguin",
     "type": "series",
     "year": 2024,
-    "genres": ["Action", "Drama", "Gangster"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Gangster"
+    ],
     "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
     "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
     "status": "completed",
@@ -1435,7 +1934,12 @@
     "title": "Mare of Easttown",
     "type": "series",
     "year": 2021,
-    "genres": ["Action", "Drama", "Crime", "Police Drama"],
+    "genres": [
+      "Action",
+      "Drama",
+      "Crime",
+      "Police Drama"
+    ],
     "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
     "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
     "status": "completed",
@@ -1448,11 +1952,149 @@
     "title": "The Pitt",
     "type": "series",
     "year": 2025,
-    "genres": ["Medical Drama", "Physcological Drama", "Drama"],
+    "genres": [
+      "Medical Drama",
+      "Physcological Drama",
+      "Drama"
+    ],
     "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
     "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
     "status": "completed",
     "rating": 8.9,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 116,
+    "title": "13 Reasons Why",
+    "type": "series",
+    "year": 2017,
+    "genres": [
+      "Teen Drama",
+      "Mystery",
+      "Psychological Drama"
+    ],
+    "poster": "https://artworks.thetvdb.com/banners/posters/323168-2.jpg",
+    "banner": "https://artworks.thetvdb.com/banners/posters/323168-2.jpg",
+    "status": "completed",
+    "rating": 7.5,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 117,
+    "title": "All American",
+    "type": "series",
+    "year": 2018,
+    "genres": [
+      "Sports Drama",
+      "Teen Drama"
+    ],
+    "poster": "https://artworks.thetvdb.com/banners/series/348200/posters/602d506405fed.jpg",
+    "banner": "https://artworks.thetvdb.com/banners/series/348200/posters/602d506405fed.jpg",
+    "status": "ongoing",
+    "rating": 7.6,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 118,
+    "title": "House",
+    "type": "series",
+    "year": 2004,
+    "genres": [
+      "Medical Drama",
+      "Mystery",
+      "Drama"
+    ],
+    "poster": "https://artworks.thetvdb.com/banners/series/73255/posters/230801.jpg",
+    "banner": "https://artworks.thetvdb.com/banners/series/73255/posters/230801.jpg",
+    "status": "completed",
+    "rating": 8.8,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 119,
+    "title": "Raised by Wolves",
+    "type": "series",
+    "year": 2020,
+    "genres": [
+      "Sci-Fi",
+      "Drama"
+    ],
+    "poster": "https://artworks.thetvdb.com/banners/v4/series/368643/posters/61e009c0bbea7.jpg",
+    "banner": "https://artworks.thetvdb.com/banners/v4/series/368643/posters/61e009c0bbea7.jpg",
+    "status": "cancelled",
+    "rating": 7.5,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 120,
+    "title": "Dark",
+    "type": "series",
+    "year": 2017,
+    "genres": [
+      "Sci-Fi",
+      "Thriller",
+      "Mystery"
+    ],
+    "poster": "https://artworks.thetvdb.com/banners/posters/334824-1.jpg",
+    "banner": "https://artworks.thetvdb.com/banners/posters/334824-1.jpg",
+    "status": "completed",
+    "rating": 8.7,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 121,
+    "title": "Barbarians",
+    "type": "series",
+    "year": 2020,
+    "genres": [
+      "Historical Drama",
+      "Action",
+      "Drama"
+    ],
+    "poster": "https://artworks.thetvdb.com/banners/v4/series/362412/posters/6352f09ba54d6.jpg",
+    "banner": "https://artworks.thetvdb.com/banners/v4/series/362412/posters/6352f09ba54d6.jpg",
+    "status": "completed",
+    "rating": 7.1,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 122,
+    "title": "Lanterns",
+    "type": "series",
+    "year": 2026,
+    "genres": [
+      "Superhero",
+      "Detective",
+      "Drama"
+    ],
+    "poster": "https://artworks.thetvdb.com/banners/v4/series/376098/posters/6a5e924c81805.jpg",
+    "banner": "https://artworks.thetvdb.com/banners/v4/series/376098/posters/6a5e924c81805.jpg",
+    "status": "ongoing",
+    "rating": 8.9,
+    "favorite": false,
+    "thoughts": ""
+  },
+  {
+    "id": 123,
+    "title": "Silo",
+    "type": "series",
+    "year": 2023,
+    "genres": [
+      "Sci-Fi",
+      "Dystopian",
+      "Mystery"
+    ],
+    "poster": "https://artworks.thetvdb.com/banners/v4/series/403245/posters/64432dea72673.jpg",
+    "banner": "https://artworks.thetvdb.com/banners/v4/series/403245/posters/64432dea72673.jpg",
+    "status": "ongoing",
+    "rating": 8.7,
     "favorite": false,
     "thoughts": ""
   }
