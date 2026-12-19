@@ -1,7 +1,7 @@
 export interface WatchItem {
   id: number;
   title: string;
-  type: "series" | "anime";
+  type: "series" | "anime" | "movie";
   year: number;
   rating: number;
   favorite: boolean;
