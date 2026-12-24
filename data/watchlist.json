@@ -9,11 +9,23 @@
       "Western"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/396390/posters/6186a841002db.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/396390/posters/6186a841002db.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/uQUHCqxHsG9blvtCoL7vluMG9Jp.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 118357,
+    "tmdbRating": 8.3,
+    "episodes": 10,
+    "seasons": 1,
+    "episodeRuntime": 56,
+    "runtime": 560,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Paramount+"
+    ]
   },
   {
     "id": 2,
@@ -25,11 +37,23 @@
       "Western"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/416491/posters/63aa25026aabf.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/416491/posters/63aa25026aabf.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/vIioWssbxRtEkIzgj8r0pCWYkYM.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 157744,
+    "tmdbRating": 8.3,
+    "episodes": 15,
+    "seasons": 2,
+    "episodeRuntime": 57,
+    "runtime": 855,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Paramount+"
+    ]
   },
   {
     "id": 3,
@@ -42,11 +66,23 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/433631/posters/6934ab30720ee.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/433631/posters/6934ab30720ee.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 224372,
+    "tmdbRating": 8.4,
+    "episodes": 12,
+    "seasons": 2,
+    "episodeRuntime": 34,
+    "runtime": 408,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 4,
@@ -61,11 +97,24 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/371028/posters/617f6a8c59e8f.jpg",
-    "banner": "https://media.themoviedb.org/t/p/w94_and_h141_face/abf8tHznhSvl9BAElD2cQeRr7do.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/5cvnxEHT3e39DvT6ARw4GNCFrB0.jpg",
     "status": "completed",
-    "rating": 9.0,
+    "rating": 9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 94605,
+    "tmdbRating": 8.7,
+    "episodes": 18,
+    "seasons": 2,
+    "episodeRuntime": 41,
+    "runtime": 738,
+    "countries": [
+      "France",
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 5,
@@ -79,11 +128,23 @@
       "Superhero"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/257655-19.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/257655-19.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/wAFuDJfZJrnh6a1wf1Vt7PqYBvR.jpg",
     "status": "Not completed",
     "rating": 7.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 1412,
+    "tmdbRating": 6.8,
+    "episodes": 170,
+    "seasons": 8,
+    "episodeRuntime": 42,
+    "runtime": 7140,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "The CW"
+    ]
   },
   {
     "id": 6,
@@ -96,11 +157,23 @@
       "War"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/74205-12.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/74205-12.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/2yDV0xLyqW88dn5qE7YCRnoYmfy.jpg",
     "status": "completed",
     "rating": 9.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 4613,
+    "tmdbRating": 8.6,
+    "episodes": 10,
+    "seasons": 1,
+    "episodeRuntime": 62,
+    "runtime": 620,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 7,
@@ -114,11 +187,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/259765-9.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/259765-9.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/mo9bfYdewzmHxnaeURB2jRPvGuX.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 41727,
+    "tmdbRating": 8,
+    "episodes": 38,
+    "seasons": 4,
+    "episodeRuntime": 50,
+    "runtime": 1900,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Cinemax"
+    ]
   },
   {
     "id": 8,
@@ -130,11 +215,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/273181/posters/625dca9d408d4.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/273181/posters/625dca9d408d4.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/rfxryDIv8huejujg4JueDJx8zCz.jpg",
     "status": "completed",
-    "rating": 9.0,
+    "rating": 9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 60059,
+    "tmdbRating": 8.7,
+    "episodes": 63,
+    "seasons": 6,
+    "episodeRuntime": 48,
+    "runtime": 3024,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "AMC"
+    ]
   },
   {
     "id": 9,
@@ -147,11 +244,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/253463-4.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/253463-4.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
     "status": "completed",
     "rating": 8.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 42009,
+    "tmdbRating": 8.3,
+    "episodes": 33,
+    "seasons": 7,
+    "episodeRuntime": 50,
+    "runtime": 1650,
+    "countries": [
+      "United Kingdom"
+    ],
+    "networks": [
+      "Channel 4",
+      "Netflix"
+    ]
   },
   {
     "id": 10,
@@ -165,11 +275,23 @@
       "Mystery"
     ],
     "poster": "https://imgs.search.brave.com/82DOzyUkX_ylwS15yOGQy7QIiWgRKqbKoCB_uIzkjw0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL00v/TVY1Qk5EZGhaREEy/TVRZdE4yRXlZaTAw/T0RrNExXSTNObVV0/TWpNNE56azVPRFkx/TnpWbVhrRXlYa0Zx/Y0djQC5fVjFfLmpw/Zw",
-    "banner": "https://artworks.thetvdb.com/banners/posters/295647-2.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/1GWiao0QYuKsoTvUmd7ivnE3qDY.jpg",
     "status": "completed",
     "rating": 7.3,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 62710,
+    "tmdbRating": 7.4,
+    "episodes": 100,
+    "seasons": 5,
+    "episodeRuntime": 42,
+    "runtime": 4200,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "NBC"
+    ]
   },
   {
     "id": 11,
@@ -182,11 +304,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/81189-10.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/81189-10.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
     "status": "completed",
     "rating": 9.5,
     "favorite": true,
-    "thoughts": "One of the greatest TV series ever made."
+    "thoughts": "One of the greatest TV series ever made.",
+    "tmdbId": 1396,
+    "tmdbRating": 9,
+    "episodes": 62,
+    "seasons": 5,
+    "episodeRuntime": 49,
+    "runtime": 3038,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "AMC"
+    ]
   },
   {
     "id": 12,
@@ -200,11 +334,23 @@
       "Romance"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/259558-4.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/259558-4.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/gQdpxVA548kTKywM9jyK8M1k77o.jpg",
     "status": "completed",
     "rating": 8.1,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 44956,
+    "tmdbRating": 7.5,
+    "episodes": 28,
+    "seasons": 1,
+    "episodeRuntime": 65,
+    "runtime": 1820,
+    "countries": [
+      "South Korea"
+    ],
+    "networks": [
+      "KBS2"
+    ]
   },
   {
     "id": 13,
@@ -217,11 +363,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5cc12861c93e4.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/5cc12861c93e4.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
     "status": "completed",
     "rating": 9.3,
     "favorite": true,
-    "thoughts": "A brilliantly crafted portrayal of one of history's greatest disasters."
+    "thoughts": "A brilliantly crafted portrayal of one of history's greatest disasters.",
+    "tmdbId": 87108,
+    "tmdbRating": 8.7,
+    "episodes": 5,
+    "seasons": 1,
+    "episodeRuntime": 65,
+    "runtime": 325,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 14,
@@ -235,11 +394,24 @@
       "Sport"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/332858-2.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/332858-2.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/5NrSIzfcBOFI9HRGV4nRYgMGhDU.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 77169,
+    "tmdbRating": 8.2,
+    "episodes": 65,
+    "seasons": 6,
+    "episodeRuntime": 31,
+    "runtime": 2015,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix",
+      "YouTube Premium"
+    ]
   },
   {
     "id": 15,
@@ -253,11 +425,23 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/259669-2.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/259669-2.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/wHcLMdK85CIJu76RNxnq6rhS2FF.jpg",
     "status": "completed",
     "rating": 7.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 40293,
+    "tmdbRating": 7.6,
+    "episodes": 28,
+    "seasons": 3,
+    "episodeRuntime": 60,
+    "runtime": 1680,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "STARZ"
+    ]
   },
   {
     "id": 16,
@@ -271,11 +455,23 @@
       "Superhero"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/281662-1.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/281662-1.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/pPALpad1Fh14g7ejyQjqKzlhrBw.jpg",
     "status": "completed",
     "rating": 8.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 61889,
+    "tmdbRating": 8.2,
+    "episodes": 39,
+    "seasons": 3,
+    "episodeRuntime": 54,
+    "runtime": 2106,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 17,
@@ -289,11 +485,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/79349-27.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/79349-27.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg",
     "status": "completed",
     "rating": 8.6,
     "favorite": true,
-    "thoughts": "Crime drama about a forensic expert who secretly hunts killers at night."
+    "thoughts": "Crime drama about a forensic expert who secretly hunts killers at night.",
+    "tmdbId": 1405,
+    "tmdbRating": 8.2,
+    "episodes": 96,
+    "seasons": 8,
+    "episodeRuntime": 60,
+    "runtime": 5760,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Showtime"
+    ]
   },
   {
     "id": 18,
@@ -305,11 +513,24 @@
       "Western"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/463308/posters/6a0864b06374d.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/463308/posters/6a0864b06374d.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/ewlmL0nxo2lLqBj69upgp2gjHpV.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": "It makes you question the line between justice and darkness."
+    "thoughts": "It makes you question the line between justice and darkness.",
+    "tmdbId": 299167,
+    "tmdbRating": 9.1,
+    "episodes": 9,
+    "seasons": 1,
+    "episodeRuntime": 47,
+    "runtime": 423,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Paramount Network",
+      "Paramount+"
+    ]
   },
   {
     "id": 19,
@@ -322,11 +543,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/269613/posters/5f593461e4921.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/269613/posters/5f593461e4921.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/e5HUXN7l8WUApAcnhGg80Nc5JKa.jpg",
     "status": "completed",
     "rating": 8.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 60622,
+    "tmdbRating": 8.3,
+    "episodes": 51,
+    "seasons": 5,
+    "episodeRuntime": 53,
+    "runtime": 2703,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "FX"
+    ]
   },
   {
     "id": 20,
@@ -338,11 +571,24 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/314614/posters/601feb0c8a666.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/314614/posters/601feb0c8a666.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/hXdQ4MWsEOX6qg6VydKrLb3YJ4g.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 67070,
+    "tmdbRating": 8.3,
+    "episodes": 12,
+    "seasons": 2,
+    "episodeRuntime": 27,
+    "runtime": 324,
+    "countries": [
+      "United Kingdom"
+    ],
+    "networks": [
+      "BBC One",
+      "BBC Three (Online)"
+    ]
   },
   {
     "id": 21,
@@ -356,11 +602,24 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/121361-4.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/121361-4.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
     "status": "completed",
     "rating": 9.2,
     "favorite": true,
-    "thoughts": "Epic fantasy series with incredible world-building."
+    "thoughts": "Epic fantasy series with incredible world-building.",
+    "tmdbId": 1399,
+    "tmdbRating": 8.5,
+    "episodes": 73,
+    "seasons": 8,
+    "episodeRuntime": 57,
+    "runtime": 4161,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 22,
@@ -374,11 +633,23 @@
       "Superhero"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/274431-26.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/274431-26.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/rbDFI2I1nMyJtX4Y3jJ4H1QRdRX.jpg",
     "status": "completed",
     "rating": 7.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 60708,
+    "tmdbRating": 7.6,
+    "episodes": 100,
+    "seasons": 5,
+    "episodeRuntime": 43,
+    "runtime": 4300,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "FOX"
+    ]
   },
   {
     "id": 23,
@@ -392,11 +663,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/259063-9.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/259063-9.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/mCwQJqyuCFlbFyJR5sWg3PqtHEN.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 40008,
+    "tmdbRating": 8.3,
+    "episodes": 39,
+    "seasons": 3,
+    "episodeRuntime": 45,
+    "runtime": 1755,
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "networks": [
+      "NBC"
+    ]
   },
   {
     "id": 24,
@@ -410,11 +694,23 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/371572/posters/6314b92a64a1f.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/371572/posters/6314b92a64a1f.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 94997,
+    "tmdbRating": 8.4,
+    "episodes": 26,
+    "seasons": 3,
+    "episodeRuntime": 61,
+    "runtime": 1586,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 25,
@@ -428,11 +724,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/340959/posters/5e8336febba23.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/340959/posters/5e8336febba23.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/2eR0H27Us1tvbjd95oW7WhiKioC.jpg",
     "status": "completed",
     "rating": 8.1,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 72750,
+    "tmdbRating": 7.9,
+    "episodes": 32,
+    "seasons": 4,
+    "episodeRuntime": 43,
+    "runtime": 1376,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "networks": [
+      "BBC America"
+    ]
   },
   {
     "id": 26,
@@ -446,11 +755,24 @@
       "History"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/323608-1.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/323608-1.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/aKYAuHyDIGnIAd35UAv1cpYWPWL.jpg",
     "status": "completed",
     "rating": 6.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 73117,
+    "tmdbRating": 7.1,
+    "episodes": 18,
+    "seasons": 2,
+    "episodeRuntime": 45,
+    "runtime": 810,
+    "countries": [
+      "Czech Republic",
+      "United States"
+    ],
+    "networks": [
+      "History"
+    ]
   },
   {
     "id": 27,
@@ -461,11 +783,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/397424/posters/672151a55006f.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/397424/posters/672151a55006f.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg",
     "status": "completed",
-    "rating": 8.0,
+    "rating": 8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 157741,
+    "tmdbRating": 8.2,
+    "episodes": 20,
+    "seasons": 3,
+    "episodeRuntime": 55,
+    "runtime": 1100,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Paramount+"
+    ]
   },
   {
     "id": 28,
@@ -478,11 +812,23 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/82672-6.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/82672-6.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/4XKzTeqiZOvmvs8iSh6GK4l3Hii.jpg",
     "status": "completed",
     "rating": 7.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 7704,
+    "tmdbRating": 7.4,
+    "episodes": 44,
+    "seasons": 2,
+    "episodeRuntime": 43,
+    "runtime": 1892,
+    "countries": [
+      "New Zealand"
+    ],
+    "networks": [
+      "Syndication"
+    ]
   },
   {
     "id": 29,
@@ -496,11 +842,23 @@
       "Horror"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/349309/posters/5ff8083c04113.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/349309/posters/5ff8083c04113.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/fRYwdeNjMqC30EhofPx5PlDpdun.jpg",
     "status": "completed",
     "rating": 7.2,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 79460,
+    "tmdbRating": 8.4,
+    "episodes": 68,
+    "seasons": 4,
+    "episodeRuntime": 43,
+    "runtime": 2924,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "The CW"
+    ]
   },
   {
     "id": 30,
@@ -514,11 +872,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/311790-1.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/311790-1.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/yqZ5ACKeNJ30mylUEzvtWZu4pGU.jpg",
     "status": "completed",
     "rating": 7.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 67116,
+    "tmdbRating": 7.3,
+    "episodes": 55,
+    "seasons": 3,
+    "episodeRuntime": 43,
+    "runtime": 2365,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "FOX"
+    ]
   },
   {
     "id": 31,
@@ -532,11 +902,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/73739-11.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/73739-11.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/yUOFocKDW7MCC5isx4FK8A68QFp.jpg",
     "status": "completed",
     "rating": 8.3,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 4607,
+    "tmdbRating": 8,
+    "episodes": 118,
+    "seasons": 6,
+    "episodeRuntime": 44,
+    "runtime": 5192,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "ABC"
+    ]
   },
   {
     "id": 32,
@@ -551,11 +933,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/357888/posters/607da9fc6a6a1.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/357888/posters/607da9fc6a6a1.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/3L8oAMr4B72XNoKAs3FY9EfKcVY.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 86831,
+    "tmdbRating": 8.2,
+    "episodes": 45,
+    "seasons": 4,
+    "episodeRuntime": 13,
+    "runtime": 585,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 33,
@@ -569,11 +963,24 @@
       "Mystery"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/295685-9.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/295685-9.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/ta5oblpMlEcIPIS2YGcq9XEkWK2.jpg",
     "status": "completed",
     "rating": 8.1,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 63174,
+    "tmdbRating": 8.4,
+    "episodes": 93,
+    "seasons": 6,
+    "episodeRuntime": 54,
+    "runtime": 5022,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "FOX",
+      "Netflix"
+    ]
   },
   {
     "id": 35,
@@ -588,11 +995,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/375921/posters/64f30bf7d09a8.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/375921/posters/64f30bf7d09a8.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
     "status": "completed",
     "rating": 7.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 96677,
+    "tmdbRating": 7.7,
+    "episodes": 25,
+    "seasons": 3,
+    "episodeRuntime": 46,
+    "runtime": 1150,
+    "countries": [
+      "France"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 36,
@@ -603,11 +1022,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/80337-4.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/80337-4.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/A5lVyejMsP5G7rAJBwU9ug3Wzou.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": true,
-    "thoughts": "A beautifully written character study of ambition, identity, and change in a transforming era."
+    "thoughts": "A beautifully written character study of ambition, identity, and change in a transforming era.",
+    "tmdbId": 1104,
+    "tmdbRating": 8.1,
+    "episodes": 92,
+    "seasons": 7,
+    "episodeRuntime": 48,
+    "runtime": 4416,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "AMC"
+    ]
   },
   {
     "id": 37,
@@ -621,11 +1052,23 @@
       "History"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/266091-14.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/266091-14.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/nLlujkVolfX9jrfQdpJHv9FPFlt.jpg",
     "status": "completed",
-    "rating": 8.0,
+    "rating": 8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 60699,
+    "tmdbRating": 7.4,
+    "episodes": 20,
+    "seasons": 2,
+    "episodeRuntime": 55,
+    "runtime": 1100,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 38,
@@ -638,11 +1081,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/373186/posters/62035779.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/373186/posters/62035779.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/AgP8MQcaG5X1ewCQMZdiP9ews4Y.jpg",
     "status": "completed",
     "rating": 7.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 81292,
+    "tmdbRating": 7.3,
+    "episodes": 10,
+    "seasons": 1,
+    "episodeRuntime": 43,
+    "runtime": 430,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 39,
@@ -656,11 +1111,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5d4dca1184832.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/5d4dca1184832.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/lpDVJuIro21gtMj9iXMFKHuroZN.jpg",
     "status": "completed",
     "rating": 8.6,
     "favorite": false,
-    "thoughts": "A criminal psychology driven by sharp writing and unforgettable performances."
+    "thoughts": "A criminal psychology driven by sharp writing and unforgettable performances.",
+    "tmdbId": 67744,
+    "tmdbRating": 8.2,
+    "episodes": 19,
+    "seasons": 2,
+    "episodeRuntime": 53,
+    "runtime": 1007,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 40,
@@ -671,11 +1138,23 @@
       "Comedy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/78286-2.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/78286-2.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/dO4lLOgNzlGylCOuZ0moy5xpQtX.jpg",
     "status": "completed",
     "rating": 8.2,
     "favorite": false,
-    "thoughts": "charming comedy that turns cultural differences into unforgettable laughs."
+    "thoughts": "charming comedy that turns cultural differences into unforgettable laughs.",
+    "tmdbId": 2508,
+    "tmdbRating": 8.2,
+    "episodes": 42,
+    "seasons": 4,
+    "episodeRuntime": 25,
+    "runtime": 1050,
+    "countries": [
+      "United Kingdom"
+    ],
+    "networks": [
+      "ITV1"
+    ]
   },
   {
     "id": 41,
@@ -690,11 +1169,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/327417/posters/61081245a014c.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/327417/posters/61081245a014c.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/xGexTKCJDkl12dTW4YCBDXWb1AD.jpg",
     "status": "completed",
     "rating": 8.2,
     "favorite": false,
-    "thoughts": "A thrilling rollercoaster of strategy, suspense, and unforgettable characters."
+    "thoughts": "A thrilling rollercoaster of strategy, suspense, and unforgettable characters.",
+    "tmdbId": 71446,
+    "tmdbRating": 8.2,
+    "episodes": 41,
+    "seasons": 3,
+    "episodeRuntime": 70,
+    "runtime": 2870,
+    "countries": [
+      "Spain"
+    ],
+    "networks": [
+      "Netflix",
+      "Antena 3"
+    ]
   },
   {
     "id": 42,
@@ -707,11 +1199,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/289590-12.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/289590-12.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/uJUe985oIuRiD3hmHQYskIMc2WU.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": true,
-    "thoughts": "One of the most unique and mind-bending shows I've watched."
+    "thoughts": "One of the most unique and mind-bending shows I've watched.",
+    "tmdbId": 62560,
+    "tmdbRating": 8.3,
+    "episodes": 45,
+    "seasons": 4,
+    "episodeRuntime": 46,
+    "runtime": 2070,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "USA Network"
+    ]
   },
   {
     "id": 43,
@@ -725,11 +1229,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/282670-9.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/282670-9.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/y9ekzkPFmWSqUU3Kj0wHmYUM8qu.jpg",
     "status": "completed",
     "rating": 8.8,
     "favorite": true,
-    "thoughts": "Perfect story telling about pablo escobar"
+    "thoughts": "Perfect story telling about pablo escobar",
+    "tmdbId": 63351,
+    "tmdbRating": 8.1,
+    "episodes": 30,
+    "seasons": 3,
+    "episodeRuntime": 51,
+    "runtime": 1530,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 44,
@@ -743,11 +1259,23 @@
       "Mystery"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/379169/posters/5f3f6b28c81ce.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/379169/posters/5f3f6b28c81ce.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/fGk5GVPP7qfEHr8b9pzS6AWsOmV.jpg",
     "status": "completed",
     "rating": 7.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 100757,
+    "tmdbRating": 8.2,
+    "episodes": 50,
+    "seasons": 5,
+    "episodeRuntime": 49,
+    "runtime": 2450,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 45,
@@ -760,11 +1288,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/329089/posters/61d7484341f02.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/329089/posters/61d7484341f02.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/aatG9iVAUL7U7OyFEmupESpOrD2.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": true,
-    "thoughts": "Dark, tense crime drama about money laundering, survival, and constant pressure."
+    "thoughts": "Dark, tense crime drama about money laundering, survival, and constant pressure.",
+    "tmdbId": 69740,
+    "tmdbRating": 8.2,
+    "episodes": 44,
+    "seasons": 4,
+    "episodeRuntime": 59,
+    "runtime": 2596,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 46,
@@ -776,11 +1316,24 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/270915-21.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/270915-21.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg",
     "status": "completed",
     "rating": 8.8,
     "favorite": true,
-    "thoughts": "Stylish crime drama about a powerful gang rising through ambition, violence, and control."
+    "thoughts": "Stylish crime drama about a powerful gang rising through ambition, violence, and control.",
+    "tmdbId": 60574,
+    "tmdbRating": 8.5,
+    "episodes": 36,
+    "seasons": 6,
+    "episodeRuntime": 57,
+    "runtime": 2052,
+    "countries": [
+      "United Kingdom"
+    ],
+    "networks": [
+      "BBC One",
+      "BBC Two"
+    ]
   },
   {
     "id": 47,
@@ -795,11 +1348,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/248742-1.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/248742-1.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/efeMgQn6iRALsOqDa2cqlf6Pw5O.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": "Smart crime thriller about predicting crimes before they happen using AI and surveillance."
+    "thoughts": "Smart crime thriller about predicting crimes before they happen using AI and surveillance.",
+    "tmdbId": 1411,
+    "tmdbRating": 8.1,
+    "episodes": 103,
+    "seasons": 5,
+    "episodeRuntime": 43,
+    "runtime": 4429,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "CBS"
+    ]
   },
   {
     "id": 48,
@@ -813,11 +1378,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5c9e0957ce5be.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/5c9e0957ce5be.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/n3Brk7roueE9HOwVmYlJx5j462g.jpg",
     "status": "completed",
     "rating": 8.3,
     "favorite": false,
-    "thoughts": "Intense escape story full of planning, twists, and nonstop tension."
+    "thoughts": "Intense escape story full of planning, twists, and nonstop tension.",
+    "tmdbId": 2288,
+    "tmdbRating": 8.1,
+    "episodes": 88,
+    "seasons": 5,
+    "episodeRuntime": 45,
+    "runtime": 3960,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "FOX"
+    ]
   },
   {
     "id": 50,
@@ -830,11 +1407,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/306719-1.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/306719-1.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/3NVXTxrzxm5x7MBaQlzeLZk9pRD.jpg",
     "status": "completed",
-    "rating": 8.0,
+    "rating": 8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 66676,
+    "tmdbRating": 7.6,
+    "episodes": 62,
+    "seasons": 5,
+    "episodeRuntime": 42,
+    "runtime": 2604,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "USA Network"
+    ]
   },
   {
     "id": 51,
@@ -848,11 +1437,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/366924/posters/655131f48f1a3.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
     "status": "completed",
-    "rating": 8.0,
+    "rating": 8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 108978,
+    "tmdbRating": 8.1,
+    "episodes": 32,
+    "seasons": 4,
+    "episodeRuntime": 49,
+    "runtime": 1568,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Prime Video"
+    ]
   },
   {
     "id": 52,
@@ -865,11 +1466,23 @@
       "Mystery"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/311954-27.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/kb9XvtEnDhBVVit4eeKygqll4EA.jpg",
     "status": "completed",
     "rating": 6.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 69050,
+    "tmdbRating": 8.4,
+    "episodes": 137,
+    "seasons": 7,
+    "episodeRuntime": 45,
+    "runtime": 6165,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "The CW"
+    ]
   },
   {
     "id": 53,
@@ -882,11 +1495,24 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/361565/posters/61126bd10a396.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/u5N8tXgGDY6jS7R8Xn42LDeL0Dk.jpg",
     "status": "completed",
     "rating": 7.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 80752,
+    "tmdbRating": 8.1,
+    "episodes": 24,
+    "seasons": 3,
+    "episodeRuntime": 53,
+    "runtime": 1272,
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "networks": [
+      "Apple TV"
+    ]
   },
   {
     "id": 54,
@@ -900,11 +1526,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/371980/posters/621096b26f0e2.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/ixgFmf1X59PUZam2qbAfskx2gQr.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 95396,
+    "tmdbRating": 8.4,
+    "episodes": 19,
+    "seasons": 3,
+    "episodeRuntime": 50,
+    "runtime": 950,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Apple TV"
+    ]
   },
   {
     "id": 55,
@@ -918,11 +1556,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/176941-17.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
     "status": "completed",
     "rating": 9.1,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 19885,
+    "tmdbRating": 8.5,
+    "episodes": 12,
+    "seasons": 4,
+    "episodeRuntime": 90,
+    "runtime": 1080,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "networks": [
+      "BBC One"
+    ]
   },
   {
     "id": 56,
@@ -934,11 +1585,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5d007d3a5ce48.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/eEXwPg7nIERmRHC1yJoBf3Q5C7k.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": "Crime drama about the rise of crack cocaine in LA and its impact on people and power."
+    "thoughts": "Crime drama about the rise of crack cocaine in LA and its impact on people and power.",
+    "tmdbId": 71694,
+    "tmdbRating": 8.4,
+    "episodes": 60,
+    "seasons": 6,
+    "episodeRuntime": 48,
+    "runtime": 2880,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "FX"
+    ]
   },
   {
     "id": 57,
@@ -952,11 +1615,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/129261-11.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/zbfXS4o6UykeXsD8djFTyV7Cj4N.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 46296,
+    "tmdbRating": 8,
+    "episodes": 33,
+    "seasons": 3,
+    "episodeRuntime": 53,
+    "runtime": 1749,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "STARZ"
+    ]
   },
   {
     "id": 58,
@@ -970,11 +1645,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/383275/posters/62ead0a3b1147.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/2meX1nMdScFOoV4370rqHWKmXhY.jpg",
     "status": "completed",
     "rating": 8.1,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 93405,
+    "tmdbRating": 7.8,
+    "episodes": 22,
+    "seasons": 3,
+    "episodeRuntime": 56,
+    "runtime": 1232,
+    "countries": [
+      "South Korea"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 59,
@@ -989,11 +1676,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/305288-4.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/56v2KjBlU4XaOv9rVYEQypROD7P.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": "Nostalgic 80s vibes with supernatural mystery."
+    "thoughts": "Nostalgic 80s vibes with supernatural mystery.",
+    "tmdbId": 66732,
+    "tmdbRating": 8.5,
+    "episodes": 42,
+    "seasons": 5,
+    "episodeRuntime": 51,
+    "runtime": 2142,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 60,
@@ -1005,11 +1704,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/247808-6.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/cwKuMNndfjSl8iQIcAISL0C1tDZ.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 37680,
+    "tmdbRating": 8.2,
+    "episodes": 134,
+    "seasons": 9,
+    "episodeRuntime": 42,
+    "runtime": 5628,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "USA Network"
+    ]
   },
   {
     "id": 61,
@@ -1023,11 +1734,23 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/175001-20.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/1F2RnXLc0fmRt7iWfBK4mNVsjno.jpg",
     "status": "completed",
     "rating": 7.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 34524,
+    "tmdbRating": 8.4,
+    "episodes": 100,
+    "seasons": 6,
+    "episodeRuntime": 42,
+    "runtime": 4200,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "MTV"
+    ]
   },
   {
     "id": 62,
@@ -1041,11 +1764,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/268592/posters/5ec0923cb5ac1.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/8ZerYKvIaNUJZvAHXYTQu4qTwFw.jpg",
     "status": "completed",
     "rating": 7.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 48866,
+    "tmdbRating": 7.9,
+    "episodes": 100,
+    "seasons": 7,
+    "episodeRuntime": 42,
+    "runtime": 4200,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "The CW"
+    ]
   },
   {
     "id": 63,
@@ -1059,11 +1794,24 @@
       "War"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/298566/posters/5e9377f69890d.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 63333,
+    "tmdbRating": 8.2,
+    "episodes": 46,
+    "seasons": 5,
+    "episodeRuntime": 55,
+    "runtime": 2530,
+    "countries": [
+      "United Kingdom"
+    ],
+    "networks": [
+      "Netflix",
+      "BBC Two"
+    ]
   },
   {
     "id": 64,
@@ -1078,11 +1826,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/392256/posters/6362e8b41ca10.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/lY2DhbA7Hy44fAKddr06UrXWWaQ.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 100088,
+    "tmdbRating": 8.4,
+    "episodes": 16,
+    "seasons": 2,
+    "episodeRuntime": 57,
+    "runtime": 912,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 65,
@@ -1096,11 +1856,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/269533-4.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/yTUwiQLbr8gHDs8LuU28c8fBQFm.jpg",
     "status": "completed",
     "rating": 7.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 60802,
+    "tmdbRating": 6.9,
+    "episodes": 56,
+    "seasons": 5,
+    "episodeRuntime": 41,
+    "runtime": 2296,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "TNT"
+    ]
   },
   {
     "id": 66,
@@ -1113,11 +1885,23 @@
       "Mystery"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/269689-11.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/v1E55BpieZSo90C0Q0H3mEdwb83.jpg",
     "status": "completed",
     "rating": 8.3,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 54344,
+    "tmdbRating": 7.7,
+    "episodes": 28,
+    "seasons": 3,
+    "episodeRuntime": 56,
+    "runtime": 1568,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 68,
@@ -1131,11 +1915,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/82459-6.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
     "status": "completed",
     "rating": 8.1,
     "favorite": true,
-    "thoughts": "Crime solving series about a man using sharp observation to catch criminals and find the truth."
+    "thoughts": "Crime solving series about a man using sharp observation to catch criminals and find the truth.",
+    "tmdbId": 5920,
+    "tmdbRating": 8.4,
+    "episodes": 151,
+    "seasons": 7,
+    "episodeRuntime": 44,
+    "runtime": 6644,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "CBS"
+    ]
   },
   {
     "id": 69,
@@ -1149,11 +1945,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/310516-3.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/pXxaORRHxvdfdpZ5kux619UsBL4.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 66276,
+    "tmdbRating": 8,
+    "episodes": 8,
+    "seasons": 1,
+    "episodeRuntime": 60,
+    "runtime": 480,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 70,
@@ -1166,11 +1975,23 @@
       "Horror"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/266883-7.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/2OAoGOvysScieVhIazrWTXj2ESp.jpg",
     "status": "completed",
     "rating": 8.2,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 46896,
+    "tmdbRating": 8.6,
+    "episodes": 92,
+    "seasons": 5,
+    "episodeRuntime": 44,
+    "runtime": 4048,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "The CW"
+    ]
   },
   {
     "id": 71,
@@ -1184,11 +2005,23 @@
       "Superhero"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/331980-3.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/jBGjbSDRxOEudW9rmQbWDzJUKq9.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 67178,
+    "episodes": 26,
+    "seasons": 2,
+    "episodeRuntime": 53,
+    "runtime": 1378,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ],
+    "tmdbRating": 8.2
   },
   {
     "id": 72,
@@ -1199,11 +2032,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/387115/posters/5f6dbc7a694a9.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/ktZaQ4FEmKpRgetiBooZETYQbmQ.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 87739,
+    "tmdbRating": 8.4,
+    "episodes": 7,
+    "seasons": 1,
+    "episodeRuntime": 59,
+    "runtime": 413,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 73,
@@ -1215,11 +2060,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/75299-17.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/lNpkvX2s8LGB0mjGODMT4o6Up7j.jpg",
     "status": "completed",
     "rating": 9.2,
     "favorite": true,
-    "thoughts": "Deep crime drama about a mafia boss balancing family life and criminal power."
+    "thoughts": "Deep crime drama about a mafia boss balancing family life and criminal power.",
+    "tmdbId": 1398,
+    "tmdbRating": 8.7,
+    "episodes": 86,
+    "seasons": 6,
+    "episodeRuntime": 52,
+    "runtime": 4472,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 74,
@@ -1232,11 +2089,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/399917/posters/62a1b30a18485.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
     "status": "completed",
-    "rating": 8.0,
+    "rating": 8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 120911,
+    "tmdbRating": 8,
+    "episodes": 16,
+    "seasons": 2,
+    "episodeRuntime": 60,
+    "runtime": 960,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Prime Video"
+    ]
   },
   {
     "id": 75,
@@ -1251,11 +2120,23 @@
       "Superhero"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/353764/posters/5efd5534a2ce9.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/gHJhN9AJV4PmJ7YpLFa9ldDWuG8.jpg",
     "status": "completed",
     "rating": 7.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 75006,
+    "tmdbRating": 8.4,
+    "episodes": 36,
+    "seasons": 4,
+    "episodeRuntime": 58,
+    "runtime": 2088,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 76,
@@ -1269,11 +2150,23 @@
       "Romance"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/63bf4a70f3055.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/cJYLon9ejKJV7ua03ab8Tj9u067.jpg",
     "status": "completed",
     "rating": 7.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 18165,
+    "tmdbRating": 8.3,
+    "episodes": 171,
+    "seasons": 8,
+    "episodeRuntime": 43,
+    "runtime": 7353,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "The CW"
+    ]
   },
   {
     "id": 77,
@@ -1286,11 +2179,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/79126-2.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/aQTtua5pG490fMfeKgtYg5B853e.jpg",
     "status": "completed",
     "rating": 9.3,
     "favorite": true,
-    "thoughts": "Realistic crime drama showing how drugs, police, and politics are connected in the city."
+    "thoughts": "Realistic crime drama showing how drugs, police, and politics are connected in the city.",
+    "tmdbId": 1438,
+    "tmdbRating": 8.6,
+    "episodes": 60,
+    "seasons": 5,
+    "episodeRuntime": 58,
+    "runtime": 3480,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 78,
@@ -1304,11 +2209,24 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/362696/posters/6447fd2e14bd2.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/foGkPxpw9h8zln81j63mix5B7m8.jpg",
     "status": "completed",
-    "rating": 8.0,
+    "rating": 8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 71912,
+    "tmdbRating": 7.9,
+    "episodes": 32,
+    "seasons": 4,
+    "episodeRuntime": 61,
+    "runtime": 1952,
+    "countries": [
+      "United States",
+      "Poland"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 79,
@@ -1322,11 +2240,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/270633-3.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/v8YFr8BbU9qsO8PYIulzTeM6Qk.jpg",
     "status": "Not completed",
     "rating": 8.9,
     "favorite": false,
-    "thoughts": "Best Dark crime story (season one)"
+    "thoughts": "Best Dark crime story (season one)",
+    "tmdbId": 46648,
+    "tmdbRating": 8.3,
+    "episodes": 30,
+    "seasons": 5,
+    "episodeRuntime": 56,
+    "runtime": 1680,
+    "countries": [
+      "Mexico",
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 80,
@@ -1340,11 +2271,24 @@
       "Mystery"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/70533-21.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/j5w04XEuFv85N3RIovXBJIHxjSb.jpg",
     "status": "Not completed",
     "rating": 8.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 1920,
+    "tmdbRating": 8.3,
+    "episodes": 48,
+    "seasons": 3,
+    "episodeRuntime": 47,
+    "runtime": 2256,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "ABC",
+      "Showtime"
+    ]
   },
   {
     "id": 81,
@@ -1358,11 +2302,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/264492-2.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/qiDOjpLj2KGDwM5MGx9YZpOrBRX.jpg",
     "status": "completed",
     "rating": 6.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 46331,
+    "tmdbRating": 7.1,
+    "episodes": 39,
+    "seasons": 3,
+    "episodeRuntime": 42,
+    "runtime": 1638,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "CBS"
+    ]
   },
   {
     "id": 82,
@@ -1376,11 +2332,25 @@
       "History"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/260449-3.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/13kblIK8DnxMurcRDkeyy2sGR7v.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": true,
-    "thoughts": "Historical drama about warriors, raids, and the rise of Viking legends."
+    "thoughts": "Historical drama about warriors, raids, and the rise of Viking legends.",
+    "tmdbId": 44217,
+    "tmdbRating": 8.1,
+    "episodes": 89,
+    "seasons": 6,
+    "episodeRuntime": 45,
+    "runtime": 4005,
+    "countries": [
+      "Canada",
+      "Ireland"
+    ],
+    "networks": [
+      "Prime Video",
+      "History"
+    ]
   },
   {
     "id": 83,
@@ -1393,11 +2363,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/294741-8.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/iukGFUQQWUdgwTGGDLb1Pw3GoZP.jpg",
     "status": "completed",
-    "rating": 8.0,
+    "rating": 8,
     "favorite": false,
-    "thoughts": "Historical drama about warriors, raids, and the rise of Viking legends"
+    "thoughts": "Historical drama about warriors, raids, and the rise of Viking legends",
+    "tmdbId": 62455,
+    "tmdbRating": 8,
+    "episodes": 40,
+    "seasons": 4,
+    "episodeRuntime": 50,
+    "runtime": 2000,
+    "countries": [
+      "Spain"
+    ],
+    "networks": [
+      "FOX España",
+      "Antena 3"
+    ]
   },
   {
     "id": 84,
@@ -1410,11 +2393,25 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/359326/posters/5f78e6b4aff98.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/akshc6F3VmhJpvniRRlgqDt1ndT.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 73544,
+    "tmdbRating": 8,
+    "episodes": 30,
+    "seasons": 3,
+    "episodeRuntime": 55,
+    "runtime": 1650,
+    "countries": [
+      "United States",
+      "Denmark"
+    ],
+    "networks": [
+      "Cinemax",
+      "Max"
+    ]
   },
   {
     "id": 85,
@@ -1427,11 +2424,23 @@
       "Mystery"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/397060/posters/6729521e6fe2c.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 119051,
+    "tmdbRating": 8.3,
+    "episodes": 16,
+    "seasons": 3,
+    "episodeRuntime": 51,
+    "runtime": 816,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 86,
@@ -1445,11 +2454,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/296762/posters/62088687.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/rX5hvSRB2k4YoIvRg6Zky52rWk0.jpg",
     "status": "completed",
     "rating": 8.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 63247,
+    "tmdbRating": 8,
+    "episodes": 36,
+    "seasons": 4,
+    "episodeRuntime": 56,
+    "runtime": 2016,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 87,
@@ -1462,11 +2483,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5cf14507193f2.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/5IIg0PhE764qVuKICgmSAE0Jotx.jpg",
     "status": "completed",
     "rating": 8.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 81355,
+    "tmdbRating": 8.2,
+    "episodes": 4,
+    "seasons": 1,
+    "episodeRuntime": 73,
+    "runtime": 292,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 88,
@@ -1478,11 +2511,23 @@
       "Western"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5d1bfa6c30c50.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": true,
-    "thoughts": "Family drama about power, land, and protecting a ranch at any cost."
+    "thoughts": "Family drama about power, land, and protecting a ranch at any cost.",
+    "tmdbId": 73586,
+    "tmdbRating": 8.3,
+    "episodes": 53,
+    "seasons": 5,
+    "episodeRuntime": 48,
+    "runtime": 2544,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Paramount Network"
+    ]
   },
   {
     "id": 89,
@@ -1496,11 +2541,25 @@
       "Horror"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/movie/6286/posters/639241fd2776c.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/aiy3G1cYWV3LgKZHY6a3QvfjhFo.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
     "status": "completed",
-    "rating": 9.0,
+    "rating": 9,
     "favorite": true,
-    "thoughts": "Intense story about humanity fighting for survival against giant titans and hidden truths."
+    "thoughts": "Intense story about humanity fighting for survival against giant titans and hidden truths.",
+    "tmdbId": 1429,
+    "tmdbRating": 8.7,
+    "episodes": 87,
+    "seasons": 4,
+    "episodeRuntime": 24,
+    "runtime": 2088,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "MBS",
+      "NHK G",
+      "TOKYO MX"
+    ]
   },
   {
     "id": 90,
@@ -1513,11 +2572,28 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/331753/posters/64c2cd7d875f8.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
     "status": "completed",
     "rating": 8.2,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 73223,
+    "tmdbRating": 8.5,
+    "episodes": 196,
+    "seasons": 2,
+    "episodeRuntime": 24,
+    "runtime": 4704,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "TV Tokyo",
+      "TV Aichi",
+      "TVQ",
+      "TV Osaka",
+      "TVh",
+      "TSC"
+    ]
   },
   {
     "id": 91,
@@ -1530,11 +2606,29 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/74796/posters/66d7d367dc8fd.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/o0NsbcIvsllg6CJX0FBFY8wWbsn.jpg",
     "status": "completed",
     "rating": 8.2,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 30984,
+    "tmdbRating": 8.3,
+    "episodes": 416,
+    "seasons": 2,
+    "episodeRuntime": 24,
+    "runtime": 9984,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "TV Tokyo",
+      "TV Aichi",
+      "TVQ",
+      "TV Osaka",
+      "TVh",
+      "TSC",
+      "BS TV Tokyo"
+    ]
   },
   {
     "id": 92,
@@ -1548,11 +2642,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/79525/posters/5e932a5ae2297.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/5hS2OIuZSKGkR8R5l3bY5zh04Ce.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 31724,
+    "tmdbRating": 8.4,
+    "episodes": 50,
+    "seasons": 2,
+    "episodeRuntime": 25,
+    "runtime": 1250,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "MBS"
+    ]
   },
   {
     "id": 93,
@@ -1567,11 +2673,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/79481/posters/6149bfa178b20.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/vW4OkKq8KHgKXQ3q2O0qBt0M5Nt.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/z8IPicmEKXUO4I2UDdMEqw7RqOE.jpg",
     "status": "completed",
-    "rating": 9.0,
+    "rating": 9,
     "favorite": false,
-    "thoughts": "Brilliant cat-and-mouse psychological thriller."
+    "thoughts": "Brilliant cat-and-mouse psychological thriller.",
+    "tmdbId": 13916,
+    "tmdbRating": 8.6,
+    "episodes": 37,
+    "seasons": 1,
+    "episodeRuntime": 22,
+    "runtime": 814,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "Nippon TV"
+    ]
   },
   {
     "id": 94,
@@ -1584,11 +2702,54 @@
       "Horror"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/348545/posters/60908d475f49a.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/nTvM4mhqNlHIvUkI1gVnW6XP7GG.jpg",
     "status": "completed",
     "rating": 8.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 85937,
+    "tmdbRating": 8.6,
+    "episodes": 63,
+    "seasons": 5,
+    "episodeRuntime": 23,
+    "runtime": 1449,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "Fuji TV",
+      "Gunma TV",
+      "TOKYO MX",
+      "BS11",
+      "Tokai Television Broadcasting",
+      "Kansai TV",
+      "Tochigi TV",
+      "Fukui TV",
+      "Hokkaido Cultural Broadcasting",
+      "Iwate Menkoi Television",
+      "TOS",
+      "Sendai Television",
+      "SAGA TV",
+      "Ishikawa TV",
+      "TNC",
+      "OHK",
+      "Kochi Sun Sun Broadcasting",
+      "Television Shin Hiroshima System",
+      "TV Shizuoka",
+      "UMK TV Miyazaki",
+      "NST",
+      "NBS",
+      "Sakuranbo TV",
+      "TSK",
+      "Ehime Broadcasting",
+      "KTS",
+      "Fukushima TV",
+      "AKT",
+      "Toyama Television",
+      "TV Kumamoto",
+      "Okinawa Television Broadcasting",
+      "KTN"
+    ]
   },
   {
     "id": 95,
@@ -1601,11 +2762,50 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/424536/posters/68d6d5b36aa2f.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg",
     "status": "completed",
     "rating": 8.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 209867,
+    "tmdbRating": 8.8,
+    "episodes": 38,
+    "seasons": 1,
+    "episodeRuntime": 25,
+    "runtime": 950,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "YTV",
+      "FBS",
+      "Chukyo TV",
+      "RNB",
+      "HTV",
+      "FCT",
+      "STV",
+      "KNB",
+      "YBS",
+      "KTK",
+      "NKT",
+      "RAB",
+      "TVI",
+      "MMT",
+      "ABS",
+      "JRT",
+      "YBC",
+      "UMK TV Miyazaki",
+      "TSB",
+      "TeNY",
+      "RNC",
+      "NIB",
+      "KKT",
+      "Daiichi-TV",
+      "FBC",
+      "RKC",
+      "KYT",
+      "KRY"
+    ]
   },
   {
     "id": 96,
@@ -1619,11 +2819,50 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/85249/posters/62078837.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/2UG177tWHy7xRmMKWJHB7nAUmKd.jpg",
     "status": "completed",
-    "rating": 9.0,
+    "rating": 9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 31911,
+    "tmdbRating": 8.7,
+    "episodes": 64,
+    "seasons": 1,
+    "episodeRuntime": 25,
+    "runtime": 1600,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "MBS",
+      "TBS",
+      "CBC",
+      "Tulip Television",
+      "SBC",
+      "BSN",
+      "tys",
+      "NBC",
+      "HBC",
+      "RKK",
+      "i-Television",
+      "SBS",
+      "IBC",
+      "BSS",
+      "MRO",
+      "OBS",
+      "TUF",
+      "RSK",
+      "TUY",
+      "tbc",
+      "RKB",
+      "KUTV",
+      "RBC",
+      "UTY",
+      "RCC",
+      "MRT",
+      "ATV",
+      "MBC"
+    ]
   },
   {
     "id": 97,
@@ -1636,11 +2875,23 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/79076-5.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/bFKKyCI89Xq98Gul8cGox8K3sZa.jpg",
     "status": "completed",
-    "rating": 9.0,
+    "rating": 9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 46298,
+    "tmdbRating": 8.7,
+    "episodes": 148,
+    "seasons": 3,
+    "episodeRuntime": 24,
+    "runtime": 3552,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "Nippon TV"
+    ]
   },
   {
     "id": 98,
@@ -1653,11 +2904,50 @@
       "Horror"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/377543/posters/5ecb7bcccc897.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
     "status": "completed",
     "rating": 8.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 95479,
+    "tmdbRating": 8.6,
+    "episodes": 59,
+    "seasons": 1,
+    "episodeRuntime": 24,
+    "runtime": 1416,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "MBS",
+      "TBS",
+      "CBC",
+      "Tulip Television",
+      "SBC",
+      "BSN",
+      "tys",
+      "NBC",
+      "HBC",
+      "RKK",
+      "i-Television",
+      "SBS",
+      "IBC",
+      "BSS",
+      "MRO",
+      "OBS",
+      "TUF",
+      "RSK",
+      "TUY",
+      "tbc",
+      "RKB",
+      "KUTV",
+      "RBC",
+      "UTY",
+      "RCC",
+      "MRT",
+      "ATV",
+      "MBC"
+    ]
   },
   {
     "id": 99,
@@ -1671,11 +2961,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/74599/posters/6103beac948eb.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/6T19aRp9zLMghZo1dTEwoNyreNZ.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 30981,
+    "tmdbRating": 8.5,
+    "episodes": 74,
+    "seasons": 1,
+    "episodeRuntime": 24,
+    "runtime": 1776,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "Nippon TV"
+    ]
   },
   {
     "id": 100,
@@ -1688,11 +2990,26 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/78857/posters/6069f97b9bad8.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
     "status": "completed",
     "rating": 8.3,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 46260,
+    "tmdbRating": 8.4,
+    "episodes": 720,
+    "seasons": 24,
+    "episodeRuntime": 25,
+    "runtime": 17780,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "TV Tokyo"
+    ],
+    "extraTmdbIds": [
+      31910
+    ]
   },
   {
     "id": 101,
@@ -1704,11 +3021,28 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/389597/posters/677a3a1d750ef.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/xMNH87maNLt9n2bMDYeI6db5VFm.jpg",
     "status": "completed",
     "rating": 8.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 127532,
+    "tmdbRating": 8.7,
+    "episodes": 25,
+    "seasons": 1,
+    "episodeRuntime": 24,
+    "runtime": 600,
+    "countries": [
+      "Japan",
+      "South Korea",
+      "United States"
+    ],
+    "networks": [
+      "Gunma TV",
+      "TOKYO MX",
+      "BS11",
+      "Tochigi TV"
+    ]
   },
   {
     "id": 102,
@@ -1722,11 +3056,23 @@
       "Horror"
     ],
     "poster": "https://artworks.thetvdb.com/banners/movies/5644/posters/25868130.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/5g3smY2VlSGhFhCUW9kKyVHipwU.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/jnwRlthXIgJB75Mt9GEl93Dczki.jpg",
     "status": "completed",
     "rating": 7.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 61374,
+    "tmdbRating": 8.2,
+    "episodes": 48,
+    "seasons": 4,
+    "episodeRuntime": 24,
+    "runtime": 1152,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "TOKYO MX"
+    ]
   },
   {
     "id": 103,
@@ -1740,11 +3086,26 @@
       "History"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/359274/posters/63c5b1a748e67.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/sPN7Ylc7swmyukJeQBNcRAl9usS.jpg",
     "status": "completed",
     "rating": 8.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 88803,
+    "tmdbRating": 8.5,
+    "episodes": 48,
+    "seasons": 2,
+    "episodeRuntime": 25,
+    "runtime": 1200,
+    "countries": [
+      "Japan"
+    ],
+    "networks": [
+      "NHK G",
+      "TOKYO MX",
+      "BS11",
+      "GBS"
+    ]
   },
   {
     "id": 104,
@@ -1758,11 +3119,23 @@
       "Fantasy"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/369950/posters/5eb452e199fca.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/369950/posters/5eb452e199fca.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/jIZTOHGp5jUlzOh7Uaculusrpkc.jpg",
     "status": "completed",
     "rating": 6.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 83125,
+    "tmdbRating": 7.1,
+    "episodes": 10,
+    "seasons": 1,
+    "episodeRuntime": 55,
+    "runtime": 550,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 105,
@@ -1776,11 +3149,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/289079-4.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/289079-4.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/1p9FUL7MKKOW0ZhsXkbpD3DVTy1.jpg",
     "status": "completed",
     "rating": 7.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 47450,
+    "tmdbRating": 7.6,
+    "episodes": 32,
+    "seasons": 3,
+    "episodeRuntime": 43,
+    "runtime": 1376,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "AMC"
+    ]
   },
   {
     "id": 106,
@@ -1795,11 +3180,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/295743-3.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/295743-3.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/bzCAMeY60hGiyTIsv2pSefsUEkf.jpg",
     "status": "completed",
     "rating": 7.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 62687,
+    "tmdbRating": 7.3,
+    "episodes": 22,
+    "seasons": 1,
+    "episodeRuntime": 45,
+    "runtime": 990,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "CBS"
+    ]
   },
   {
     "id": 107,
@@ -1813,11 +3210,23 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/258823-8.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/258823-8.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/2wCN49piyT6El4TQZrMy3YGkI7l.jpg",
     "status": "completed",
     "rating": 6.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 1410,
+    "tmdbRating": 6.4,
+    "episodes": 42,
+    "seasons": 2,
+    "episodeRuntime": 42,
+    "runtime": 1764,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "NBC"
+    ]
   },
   {
     "id": 108,
@@ -1831,11 +3240,23 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/5bacc6d90542a.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/5bacc6d90542a.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/A6I3M4MIA2Pi2gS6vGdg2eVlVXT.jpg",
     "status": "completed",
     "rating": 7.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 68421,
+    "tmdbRating": 7.6,
+    "episodes": 18,
+    "seasons": 2,
+    "episodeRuntime": 54,
+    "runtime": 972,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 109,
@@ -1851,11 +3272,24 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/65e4f7ab6d5a8.jpg",
-    "banner": "https://image.tmdb.org/t/p/original/7ZP6HoliHwWvn9mebgGFT9oAeiy.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/lYD41UqeRJohZ2nJnpwpSQJiCcj.jpg",
     "status": "completed",
     "rating": 7.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 37664,
+    "tmdbRating": 7.3,
+    "episodes": 22,
+    "seasons": 1,
+    "episodeRuntime": 42,
+    "runtime": 924,
+    "countries": [
+      "United States",
+      "Canada"
+    ],
+    "networks": [
+      "The CW"
+    ]
   },
   {
     "id": 110,
@@ -1870,11 +3304,24 @@
       "Sci-Fi"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/289096-3.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/289096-3.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/h3iaMumqJlv2Z1CcIdGNVMJrB2a.jpg",
     "status": "completed",
     "rating": 7.2,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 64122,
+    "tmdbRating": 6.9,
+    "episodes": 20,
+    "seasons": 2,
+    "episodeRuntime": 42,
+    "runtime": 840,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "MTV",
+      "Spike"
+    ]
   },
   {
     "id": 111,
@@ -1888,11 +3335,26 @@
       "Thriller"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/368109/posters/65203e439efc6.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/368109/posters/65203e439efc6.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/d1JhyWMGdIFM5GNvtCKNnMX1qzA.jpg",
     "status": "completed",
     "rating": 7.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 91725,
+    "tmdbRating": 7.4,
+    "episodes": 6,
+    "seasons": 1,
+    "episodeRuntime": 54,
+    "runtime": 324,
+    "countries": [
+      "Belgium",
+      "France",
+      "United Kingdom",
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 112,
@@ -1906,11 +3368,24 @@
       "Thriller"
     ],
     "poster": "https://media.themoviedb.org/t/p/w600_and_h900_face/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-    "banner": "https://media.themoviedb.org/t/p/w600_and_h900_face/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
     "status": "completed",
     "rating": 7.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 124364,
+    "tmdbRating": 8.5,
+    "episodes": 40,
+    "seasons": 5,
+    "episodeRuntime": 50,
+    "runtime": 2000,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Epix",
+      "MGM+"
+    ]
   },
   {
     "id": 113,
@@ -1923,11 +3398,24 @@
       "Gangster"
     ],
     "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
-    "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/4TdmuuwiIiKw3JOjIuhdgYxRXnN.jpg",
     "status": "completed",
     "rating": 8.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 194764,
+    "tmdbRating": 8.4,
+    "episodes": 8,
+    "seasons": 1,
+    "episodeRuntime": 58,
+    "runtime": 464,
+    "countries": [
+      "United States",
+      "Ireland"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 114,
@@ -1941,11 +3429,24 @@
       "Police Drama"
     ],
     "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
-    "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/7X1IGIl1JMJ9YFzJymCVoqZbvTR.jpg",
     "status": "completed",
     "rating": 8.4,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 115004,
+    "tmdbRating": 8.2,
+    "episodes": 7,
+    "seasons": 1,
+    "episodeRuntime": 59,
+    "runtime": 413,
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 115,
@@ -1954,15 +3455,28 @@
     "year": 2025,
     "genres": [
       "Medical Drama",
-      "Physcological Drama",
+      "Psychological Drama",
       "Drama"
     ],
     "poster": "https://media.themoviedb.org/t/p/w188_and_h282_face/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-    "banner": "https://media.themoviedb.org/t/p/w188_and_h282_face/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
     "status": "completed",
     "rating": 8.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 250307,
+    "tmdbRating": 8.7,
+    "episodes": 45,
+    "seasons": 3,
+    "episodeRuntime": 49,
+    "runtime": 2205,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Max",
+      "HBO Max"
+    ]
   },
   {
     "id": 116,
@@ -1975,11 +3489,23 @@
       "Psychological Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/323168-2.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/323168-2.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/c4CSgKL6QfkJxsWcGYDyTxpbzpW.jpg",
     "status": "completed",
     "rating": 7.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 66788,
+    "tmdbRating": 7.5,
+    "episodes": 49,
+    "seasons": 4,
+    "episodeRuntime": 55,
+    "runtime": 2695,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 117,
@@ -1991,11 +3517,23 @@
       "Teen Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/348200/posters/602d506405fed.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/348200/posters/602d506405fed.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/2sAQs9nIhLXcJU7rz8Vq19j8rO0.jpg",
     "status": "ongoing",
     "rating": 7.6,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 82428,
+    "tmdbRating": 8.1,
+    "episodes": 132,
+    "seasons": 8,
+    "episodeRuntime": 43,
+    "runtime": 5676,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "The CW"
+    ]
   },
   {
     "id": 118,
@@ -2008,11 +3546,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/series/73255/posters/230801.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/series/73255/posters/230801.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
     "status": "completed",
     "rating": 8.8,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 1408,
+    "tmdbRating": 8.6,
+    "episodes": 176,
+    "seasons": 8,
+    "episodeRuntime": 44,
+    "runtime": 7744,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "FOX"
+    ]
   },
   {
     "id": 119,
@@ -2024,11 +3574,25 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/368643/posters/61e009c0bbea7.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/368643/posters/61e009c0bbea7.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/na2xUduK8HviOFT97TiFG2MkJmY.jpg",
     "status": "cancelled",
     "rating": 7.5,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 85723,
+    "tmdbRating": 7.5,
+    "episodes": 18,
+    "seasons": 2,
+    "episodeRuntime": 50,
+    "runtime": 900,
+    "countries": [
+      "South Africa",
+      "United Kingdom",
+      "United States"
+    ],
+    "networks": [
+      "HBO Max"
+    ]
   },
   {
     "id": 120,
@@ -2041,11 +3605,23 @@
       "Mystery"
     ],
     "poster": "https://artworks.thetvdb.com/banners/posters/334824-1.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/posters/334824-1.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
     "status": "completed",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 70523,
+    "tmdbRating": 8.4,
+    "episodes": 26,
+    "seasons": 3,
+    "episodeRuntime": 51,
+    "runtime": 1326,
+    "countries": [
+      "Germany"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 121,
@@ -2058,11 +3634,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/362412/posters/6352f09ba54d6.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/362412/posters/6352f09ba54d6.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/iU955nBcsc5Zr5e31eWU2xKVqHk.jpg",
     "status": "completed",
     "rating": 7.1,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 93785,
+    "tmdbRating": 7.3,
+    "episodes": 12,
+    "seasons": 2,
+    "episodeRuntime": 45,
+    "runtime": 540,
+    "countries": [
+      "Germany"
+    ],
+    "networks": [
+      "Netflix"
+    ]
   },
   {
     "id": 122,
@@ -2075,11 +3663,23 @@
       "Drama"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/376098/posters/6a5e924c81805.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/376098/posters/6a5e924c81805.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
     "status": "ongoing",
     "rating": 8.9,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 95350,
+    "tmdbRating": 8.1,
+    "episodes": 8,
+    "seasons": 1,
+    "episodeRuntime": 54,
+    "runtime": 432,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "HBO"
+    ]
   },
   {
     "id": 123,
@@ -2092,10 +3692,22 @@
       "Mystery"
     ],
     "poster": "https://artworks.thetvdb.com/banners/v4/series/403245/posters/64432dea72673.jpg",
-    "banner": "https://artworks.thetvdb.com/banners/v4/series/403245/posters/64432dea72673.jpg",
+    "banner": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
     "status": "ongoing",
     "rating": 8.7,
     "favorite": false,
-    "thoughts": ""
+    "thoughts": "",
+    "tmdbId": 125988,
+    "tmdbRating": 8.2,
+    "episodes": 31,
+    "seasons": 4,
+    "episodeRuntime": 52,
+    "runtime": 1612,
+    "countries": [
+      "United States"
+    ],
+    "networks": [
+      "Apple TV"
+    ]
   }
 ]

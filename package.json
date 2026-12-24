@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "enrich": "node scripts/enrich-watchlist.mjs --only-missing"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.4",

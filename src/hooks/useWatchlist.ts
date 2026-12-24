@@ -11,14 +11,7 @@ export function useWatchlist() {
 
 export function useMediaById(id: number) {
   const watchlist = useWatchlist();
-  return useMemo(() => {
-    console.log("useMediaById - Looking for ID:", id);
-    console.log("useMediaById - Watchlist length:", watchlist.length);
-    console.log("useMediaById - First item ID:", watchlist[0]?.id);
-    const found = watchlist.find((item) => item.id === id);
-    console.log("useMediaById - Found:", !!found);
-    return found;
-  }, [watchlist, id]);
+  return useMemo(() => watchlist.find((item) => item.id === id), [watchlist, id]);
 }
 
 export function useFilteredMedia(filters: {

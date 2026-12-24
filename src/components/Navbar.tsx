@@ -4,6 +4,7 @@ import { useTheme } from "./ThemeProvider";
 import { Moon, Sun, Tv, Film, Home, Heart, BarChart3, Menu } from "lucide-react";
 import { Button } from "./ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle, SheetDescription } from "./ui/sheet";
+import { GlobalSearch } from "./GlobalSearch";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -56,6 +57,8 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <GlobalSearch />
+
           <Button
             variant="ghost"
             size="icon"

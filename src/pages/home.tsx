@@ -1,8 +1,9 @@
 import React from "react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import { Star, TrendingUp, Tv, Film, User } from "lucide-react";
+import { Star, TrendingUp, Tv, Film, User, Eye } from "lucide-react";
 import { useTopMedia, useStats } from "@/hooks/useWatchlist";
+import { useVisitCounter } from "@/hooks/useVisitCounter";
 import { MediaCard } from "@/components/MediaCard";
 import { Button } from "@/components/ui/button";
 
@@ -13,6 +14,7 @@ const AMAN_PHOTO_URL = "/aman-photo.jpg";
 export default function Home() {
   const topMedia = useTopMedia(10);
   const stats = useStats();
+  const visits = useVisitCounter();
   const heroItem = topMedia[0];
 
   return (
@@ -42,6 +44,41 @@ export default function Home() {
               transition={{ duration: 0.9, ease: "easeOut" }}
               className="flex-1 max-w-2xl order-2 lg:order-1"
             >
+              {/* Live Global Site Visits Badge */}
+              <motion.div
+                initial={{ opacity: 0, y: 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.05, duration: 0.6 }}
+                className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-border/70 bg-card/70 px-4 py-1.5 shadow-sm backdrop-blur-md"
+                title={
+                  visits.error
+                    ? "Visit counter unavailable (may be blocked offline or by an ad blocker)"
+                    : "Total global website visits across all visitors"
+                }
+              >
+                <span className="relative flex h-2 w-2">
+                  {!visits.error && (
+                    <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
+                  )}
+                  <span
+                    className={`relative inline-flex h-2 w-2 rounded-full ${
+                      visits.error ? "bg-muted-foreground/50" : "bg-emerald-500"
+                    }`}
+                  />
+                </span>
+                <Eye className="w-3.5 h-3.5 text-ring" />
+                <span className="text-sm font-black tabular-nums text-foreground">
+                  {visits.count !== null
+                    ? visits.count.toLocaleString()
+                    : visits.isLoading
+                    ? "···"
+                    : "—"}
+                </span>
+                <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                  Site Visits
+                </span>
+              </motion.div>
+
               {/* The name — big, proud, impossible to miss */}
               <motion.h1
                 initial={{ opacity: 0, y: 20 }}
